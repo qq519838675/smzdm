@@ -2,286 +2,169 @@
   "schema": "smzdm-recent-deals/v1",
   "timezone": "Asia/Shanghai",
   "window_hours": 24,
-  "count": 31,
+  "count": 18,
   "deals": [
+    {
+      "id": "188092743",
+      "title": "特仑苏 纯牛奶 250ml×12盒",
+      "price": "12.85元",
+      "url": "https://www.smzdm.com/p/188092743/",
+      "published_at": "2026-12-19T15:56:14+08:00",
+      "votes": 26,
+      "comments": 39
+    },
+    {
+      "id": "187947796",
+      "title": "88VIP、淘金币可用：AXE A类维E护手洗洁精 柠檬香型 1.18kg*4瓶 整箱装",
+      "price": "34.95元正文更低价34.21元（需凑单）",
+      "url": "https://www.smzdm.com/p/187947796/",
+      "published_at": "2026-12-19T13:30:54+08:00",
+      "votes": 10,
+      "comments": 3
+    },
+    {
+      "id": "188085573",
+      "title": "蒙牛 全脂纯牛奶 200ml×24包",
+      "price": "14.9元",
+      "url": "https://www.smzdm.com/p/188085573/",
+      "published_at": "2026-12-19T13:12:17+08:00",
+      "votes": 12,
+      "comments": 16
+    },
+    {
+      "id": "188079413",
+      "title": "海飞丝 SPA香氛幽香馥郁洗发水 450g+200g（共650g）",
+      "price": "27.41元（需用券）",
+      "url": "https://www.smzdm.com/p/188079413/",
+      "published_at": "2026-12-19T11:50:31+08:00",
+      "votes": 12,
+      "comments": 8
+    },
+    {
+      "id": "188082630",
+      "title": "大希地 原切牛排眼肉 1.7kg",
+      "price": "159.9元",
+      "url": "https://www.smzdm.com/p/188082630/",
+      "published_at": "2026-12-19T11:40:08+08:00",
+      "votes": 14,
+      "comments": 16
+    },
+    {
+      "id": "188081220",
+      "title": "现代牧业 三只小牛纯牛奶 200ml×24盒",
+      "price": "24.52元（需买3件，需用券）",
+      "url": "https://www.smzdm.com/p/188081220/",
+      "published_at": "2026-12-19T10:59:38+08:00",
+      "votes": 28,
+      "comments": 23
+    },
+    {
+      "id": "188079582",
+      "title": "京鲜生 新疆阿克苏苹果 8.5斤装 单果75-80mm",
+      "price": "44.99元（需用券）",
+      "url": "https://www.smzdm.com/p/188079582/",
+      "published_at": "2026-12-19T10:50:11+08:00",
+      "votes": 14,
+      "comments": 9
+    },
+    {
+      "id": "188079141",
+      "title": "佳沃 蓝莓 22mm+ 6盒装 约125g/盒",
+      "price": "59.99元",
+      "url": "https://www.smzdm.com/p/188079141/",
+      "published_at": "2026-12-19T10:42:09+08:00",
+      "votes": 14,
+      "comments": 7
+    },
+    {
+      "id": "188078818",
+      "title": "柴火大院 2026年新米 特等五常大米 原粮稻花香2号 5kg",
+      "price": "36.95元",
+      "url": "https://www.smzdm.com/p/188078818/",
+      "published_at": "2026-12-19T10:31:31+08:00",
+      "votes": 22,
+      "comments": 34
+    },
+    {
+      "id": "187947339",
+      "title": "88VIP、淘金币可用：心相印 三层抽纸 150抽×20包（190×131mm）",
+      "price": "19.27元正文更低价18.41元",
+      "url": "https://www.smzdm.com/p/187947339/",
+      "published_at": "2026-12-19T10:18:10+08:00",
+      "votes": 25,
+      "comments": 21
+    },
     {
       "id": "187967250",
       "title": "鲜京采 X七鲜私厨 羊肉韭菜水饺 400g/20只",
       "price": "9.98元",
       "url": "https://www.smzdm.com/p/187967250/",
-      "published_at": "2026-12-18T21:22:45+08:00",
-      "votes": 10,
-      "comments": 11
+      "published_at": "2026-12-19T10:07:12+08:00",
+      "votes": 14,
+      "comments": 18
     },
     {
       "id": "187975237",
       "title": "都乐 泰国冷冻金枕榴莲肉 700g*2袋",
       "price": "137.99元返20积分后",
       "url": "https://www.smzdm.com/p/187975237/",
-      "published_at": "2026-12-18T21:22:32+08:00",
-      "votes": 30,
-      "comments": 25
-    },
-    {
-      "id": "188054661",
-      "title": "老四川 重庆特产 烧烤牛肉干 60g",
-      "price": "4.99元（需买10件，需用券）",
-      "url": "https://www.smzdm.com/p/188054661/",
-      "published_at": "2026-12-18T20:39:26+08:00",
-      "votes": 10,
-      "comments": 12
-    },
-    {
-      "id": "188044717",
-      "title": "阿麦斯 圣诞系列 4D苹果爆汁软糖 100g/罐",
-      "price": "16.82元（需用券）",
-      "url": "https://www.smzdm.com/p/188044717/",
-      "published_at": "2026-12-18T20:16:54+08:00",
-      "votes": 14,
-      "comments": 17
-    },
-    {
-      "id": "188044934",
-      "title": "阿麦斯 圣诞系列 苹果味爆汁软糖 闪亮靴子罐 80g/罐",
-      "price": "15.33元（需用券）",
-      "url": "https://www.smzdm.com/p/188044934/",
-      "published_at": "2026-12-18T20:15:58+08:00",
-      "votes": 12,
-      "comments": 16
-    },
-    {
-      "id": "187912953",
-      "title": "春江月 苹果干 500g（三蒸三晒无添加）",
-      "price": "28.9元（需用券）",
-      "url": "https://www.smzdm.com/p/187912953/",
-      "published_at": "2026-12-18T20:06:09+08:00",
-      "votes": 10,
-      "comments": 18
-    },
-    {
-      "id": "187926696",
-      "title": "轩妈 圣诞节礼物苹果蛋黄酥260g",
-      "price": "30.9元淘金币到手价27.07元，返16积分后",
-      "url": "https://www.smzdm.com/p/187926696/",
-      "published_at": "2026-12-18T20:03:26+08:00",
-      "votes": 16,
-      "comments": 20
-    },
-    {
-      "id": "188050612",
-      "title": "88VIP：依视路 钻晶X4升级膜致 1.6折射率非球面近视镜片 ×2片（赠超轻钛框）",
-      "price": "305元（需用券）",
-      "url": "https://www.smzdm.com/p/188050612/",
-      "published_at": "2026-12-18T18:28:29+08:00",
-      "votes": 10,
-      "comments": 5
-    },
-    {
-      "id": "188017689",
-      "title": "蒙牛 全脂纯牛奶 211ml×10盒",
-      "price": "9.9元（需用券）",
-      "url": "https://www.smzdm.com/p/188017689/",
-      "published_at": "2026-12-18T17:00:27+08:00",
-      "votes": 38,
-      "comments": 13
-    },
-    {
-      "id": "188041886",
-      "title": "特仑苏 有机纯牛奶 200ml×24盒",
-      "price": "25.81元",
-      "url": "https://www.smzdm.com/p/188041886/",
-      "published_at": "2026-12-18T16:30:47+08:00",
-      "votes": 10,
-      "comments": 14
-    },
-    {
-      "id": "188023337",
-      "title": "云南花香蓝莓特大果 100g×6盒 单果18-20mm",
-      "price": "26.99元（需买2件，需用券）",
-      "url": "https://www.smzdm.com/p/188023337/",
-      "published_at": "2026-12-18T16:25:26+08:00",
-      "votes": 10,
-      "comments": 7
-    },
-    {
-      "id": "188036276",
-      "title": "偶狸酱 果蔬餐具洗洁精 1.66斤",
-      "price": "0元（需用券）",
-      "url": "https://www.smzdm.com/p/188036276/",
-      "published_at": "2026-12-18T14:07:37+08:00",
-      "votes": 18,
-      "comments": 29
-    },
-    {
-      "id": "187916270",
-      "title": "今日必买：柴火大院 猫超臻选2026年新米特等五常大米5kg原粮稻花香2号",
-      "price": "39.37元",
-      "url": "https://www.smzdm.com/p/187916270/",
-      "published_at": "2026-12-18T12:58:59+08:00",
-      "votes": 20,
-      "comments": 21
-    },
-    {
-      "id": "188032214",
-      "title": "国家补贴、今日必买：统一 老坛酸菜牛肉面 121g×5袋",
-      "price": "5.82元",
-      "url": "https://www.smzdm.com/p/188032214/",
-      "published_at": "2026-12-18T12:05:21+08:00",
-      "votes": 12,
-      "comments": 16
-    },
-    {
-      "id": "188031956",
-      "title": "淘金币可用、88VIP、今日必买：德佑 企鹅系列除菌湿厕纸加厚加大款 80抽×4包",
-      "price": "30.89元正文更低价26.24元（需凑单）",
-      "url": "https://www.smzdm.com/p/188031956/",
-      "published_at": "2026-12-18T11:58:10+08:00",
-      "votes": 12,
-      "comments": 15
-    },
-    {
-      "id": "187940764",
-      "title": "太平 优冠牛奶香脆 1000g 买一送一",
-      "price": "41.4元返35值得买积分后",
-      "url": "https://www.smzdm.com/p/187940764/",
-      "published_at": "2026-12-18T11:15:52+08:00",
-      "votes": 61,
-      "comments": 83
-    },
-    {
-      "id": "188024979",
-      "title": "胡姬花 古法花生油 158ml",
-      "price": "2.5元",
-      "url": "https://www.smzdm.com/p/188024979/",
-      "published_at": "2026-12-18T11:11:15+08:00",
-      "votes": 10,
-      "comments": 6
-    },
-    {
-      "id": "188028640",
-      "title": "京鲜生 智利进口Santina品种车厘子J级大果 5斤礼盒装",
-      "price": "105.4元返45值得买积分后",
-      "url": "https://www.smzdm.com/p/188028640/",
-      "published_at": "2026-12-18T11:06:50+08:00",
-      "votes": 12,
-      "comments": 27
-    },
-    {
-      "id": "188027067",
-      "title": "今日必买：思念 灌汤冷鲜肉猪肉荠菜水饺 1kg约60只",
-      "price": "6.87元（需买6件，需用券）",
-      "url": "https://www.smzdm.com/p/188027067/",
-      "published_at": "2026-12-18T10:56:24+08:00",
-      "votes": 10,
-      "comments": 19
-    },
-    {
-      "id": "188021867",
-      "title": "小牛凯西 菲力牛排 750g/10片+烤肠 250g/10根+黑椒酱 20g×5袋",
-      "price": "69.9元（需用券）",
-      "url": "https://www.smzdm.com/p/188021867/",
-      "published_at": "2026-12-18T10:50:38+08:00",
-      "votes": 10,
-      "comments": 4
-    },
-    {
-      "id": "188023583",
-      "title": "88VIP、淘金币可用：婴元素 除菌除螨婴儿洗衣液 2L×4瓶",
-      "price": "27.65元正文更低价18.51元（需用券）",
-      "url": "https://www.smzdm.com/p/188023583/",
-      "published_at": "2026-12-18T10:12:31+08:00",
-      "votes": 20,
-      "comments": 20
-    },
-    {
-      "id": "188023380",
-      "title": "今日必买：光明 酸牛奶饮品原味 125ml×36盒",
-      "price": "26.47元淘金币到手23.66元",
-      "url": "https://www.smzdm.com/p/188023380/",
-      "published_at": "2026-12-18T10:11:29+08:00",
-      "votes": 24,
-      "comments": 6
-    },
-    {
-      "id": "188023257",
-      "title": "今日必买：得宝 无香4层抽纸 80抽×20包 M码",
-      "price": "33.96元（需买2件，需用券）",
-      "url": "https://www.smzdm.com/p/188023257/",
-      "published_at": "2026-12-18T10:08:24+08:00",
-      "votes": 12,
-      "comments": 4
-    },
-    {
-      "id": "187780265",
-      "title": "今日必买：天猫超市 猫超臻选浓香花生油5L*4桶零反食用油物理压榨一级",
-      "price": "239.45元淘金币到手206.43元",
-      "url": "https://www.smzdm.com/p/187780265/",
-      "published_at": "2026-12-18T10:07:37+08:00",
-      "votes": 12,
-      "comments": 15
+      "published_at": "2026-12-19T10:07:03+08:00",
+      "votes": 34,
+      "comments": 28
     },
     {
       "id": "170440989",
       "title": "今日必买：美团闪购 时令水果专场 领59-20/69-25/99-30神券",
       "price": "",
       "url": "https://www.smzdm.com/p/170440989/",
-      "published_at": "2026-12-18T10:01:35+08:00",
+      "published_at": "2026-12-19T10:02:57+08:00",
       "votes": 25,
       "comments": 4
     },
     {
-      "id": "188017499",
-      "title": "JDBMO 云南花香蓝莓特大果 100g×6盒 单果18-20mm",
-      "price": "26.99元（需买2件，需用券）",
-      "url": "https://www.smzdm.com/p/188017499/",
-      "published_at": "2026-12-18T09:50:29+08:00",
-      "votes": 10,
-      "comments": 4
+      "id": "188074774",
+      "title": "今日必买：柴火大院 东北五常大米 10kg",
+      "price": "55.55元",
+      "url": "https://www.smzdm.com/p/188074774/",
+      "published_at": "2026-12-19T09:09:22+08:00",
+      "votes": 36,
+      "comments": 35
     },
     {
-      "id": "187965308",
-      "title": "京鲜生 精选云南花香蓝莓 12盒*100g 18mm+",
-      "price": "59.8元",
-      "url": "https://www.smzdm.com/p/187965308/",
-      "published_at": "2026-12-18T08:42:02+08:00",
+      "id": "188073499",
+      "title": "今日必买：奥妙 三合一洗衣液 12斤 薰衣草香",
+      "price": "35.8元（需用券）",
+      "url": "https://www.smzdm.com/p/188073499/",
+      "published_at": "2026-12-19T08:48:25+08:00",
       "votes": 12,
-      "comments": 25
+      "comments": 12
     },
     {
-      "id": "188015147",
-      "title": "酷态科 CP3氮化镓40W苹果充电器",
-      "price": "26.4元",
-      "url": "https://www.smzdm.com/p/188015147/",
-      "published_at": "2026-12-18T08:21:21+08:00",
-      "votes": 148,
-      "comments": 7400
+      "id": "188034240",
+      "title": "每日必抢：蔡司视特耐 1.67超薄非球面树脂镜片×2片 9051超轻钛架",
+      "price": "299元评论+下单送擦拭纸一盒",
+      "url": "https://www.smzdm.com/p/188034240/",
+      "published_at": "2026-12-19T07:55:00+08:00",
+      "votes": 24,
+      "comments": 30
     },
     {
-      "id": "188014448",
-      "title": "万新 1.56非球面树脂镜片+2856玫瑰金超轻钛架多款可选（来架免费加工）",
-      "price": "69元包邮（评论+下单送擦拭纸一盒）",
-      "url": "https://www.smzdm.com/p/188014448/",
-      "published_at": "2026-12-18T08:15:48+08:00",
-      "votes": 13,
-      "comments": 13
-    },
-    {
-      "id": "188014163",
-      "title": "每日必抢：蔡司视特耐 1.67超薄非球面树脂镜片*2片+3517冰雾色超轻钛架多款可选（可升级施洛华镜架）Z",
-      "price": "299元包邮（评论+下单送擦拭纸一盒）",
-      "url": "https://www.smzdm.com/p/188014163/",
-      "published_at": "2026-12-18T08:12:09+08:00",
-      "votes": 14,
+      "id": "188034199",
+      "title": "每日必抢：凯米 1.74极薄非球面树脂镜片 9051超轻钛架 TK1",
+      "price": "239元评论+下单送擦拭纸一盒",
+      "url": "https://www.smzdm.com/p/188034199/",
+      "published_at": "2026-12-19T07:55:00+08:00",
+      "votes": 15,
       "comments": 14
     },
     {
-      "id": "188014139",
-      "title": "每日必抢：凯米 1.74极薄非球面树脂镜片（高度数更显薄）+9051黑银超轻钛架多款可选（可升级施洛华镜架）TK1",
-      "price": "239元包邮（评论+下单送擦拭纸一盒）",
-      "url": "https://www.smzdm.com/p/188014139/",
-      "published_at": "2026-12-18T08:10:09+08:00",
-      "votes": 12,
-      "comments": 14
+      "id": "187932141",
+      "title": "88VIP：特仑苏 蒙牛 特仑苏 纯牛奶 250ml×16盒",
+      "price": "21.49元淘金币到手17.11元",
+      "url": "https://www.smzdm.com/p/187932141/",
+      "published_at": "2026-12-19T06:58:49+08:00",
+      "votes": 108,
+      "comments": 120
     }
   ]
 }
