@@ -2,358 +2,88 @@
   "schema": "smzdm-recent-deals/v1",
   "timezone": "Asia/Shanghai",
   "window_hours": 24,
-  "count": 39,
+  "count": 9,
   "deals": [
     {
-      "id": "188739484",
-      "title": "湾仔码头 大虾猪肉扇贝柱鱼籽水饺 240g12只",
-      "price": "13.9元（需买6件，需用券）",
-      "url": "https://www.smzdm.com/p/188739484/",
-      "published_at": "2026-12-31T21:20:26+08:00",
-      "votes": 12,
-      "comments": 11
+      "id": "188769809",
+      "title": "万新 高清耐磨非球面近视镜片+超轻钛框 1.67折射率×2 现片",
+      "price": "109元",
+      "url": "https://www.smzdm.com/p/188769809/",
+      "published_at": "2027-01-01T13:32:16+08:00",
+      "votes": 14,
+      "comments": 7
     },
     {
-      "id": "188739370",
-      "title": "周黑鸭 星享锁鲜装 卤鸡翅尖 150g（选5赠135g鸭脖）",
-      "price": "7.98元（需买5件，需用券）",
-      "url": "https://www.smzdm.com/p/188739370/",
-      "published_at": "2026-12-31T21:14:29+08:00",
-      "votes": 12,
-      "comments": 13
-    },
-    {
-      "id": "188712216",
-      "title": "1号会员店 新西兰散养原切羔羊肉卷 净重2斤",
-      "price": "65.94元",
-      "url": "https://www.smzdm.com/p/188712216/",
-      "published_at": "2026-12-31T21:01:41+08:00",
-      "votes": 18,
-      "comments": 18
-    },
-    {
-      "id": "188739141",
-      "title": "思念 鲜美大虾仁水饺 400g×5袋",
-      "price": "49.9元",
-      "url": "https://www.smzdm.com/p/188739141/",
-      "published_at": "2026-12-31T21:01:28+08:00",
+      "id": "188768121",
+      "title": "京东超市 原切牛肋条 净重2斤",
+      "price": "69.66元（需用券）",
+      "url": "https://www.smzdm.com/p/188768121/",
+      "published_at": "2027-01-01T13:18:18+08:00",
       "votes": 10,
-      "comments": 12
+      "comments": 42
     },
     {
       "id": "188677740",
       "title": "京东超市 海外直采 惠选原切牛胸部肋条 净重4斤(500g×4)",
       "price": "149.51元",
       "url": "https://www.smzdm.com/p/188677740/",
-      "published_at": "2026-12-31T20:37:45+08:00",
+      "published_at": "2027-01-01T12:03:08+08:00",
       "votes": 26,
-      "comments": 22
+      "comments": 24
     },
     {
-      "id": "188708106",
-      "title": "京东超市 澳洲和牛M4-5雪花牛排 800g",
-      "price": "107.22元（需用券）",
-      "url": "https://www.smzdm.com/p/188708106/",
-      "published_at": "2026-12-31T20:37:39+08:00",
-      "votes": 22,
-      "comments": 13
-    },
-    {
-      "id": "188658254",
-      "title": "京东超市 上脑牛肉片（偏瘦） 净重2斤（可配金钱腱、眼肉牛排、牛肋条等）",
-      "price": "70.32元",
-      "url": "https://www.smzdm.com/p/188658254/",
-      "published_at": "2026-12-31T20:37:33+08:00",
-      "votes": 30,
-      "comments": 35
-    },
-    {
-      "id": "188657531",
-      "title": "京东超市 原切眼肉牛排 净重2斤",
-      "price": "87.92元",
-      "url": "https://www.smzdm.com/p/188657531/",
-      "published_at": "2026-12-31T20:37:28+08:00",
-      "votes": 34,
-      "comments": 30
-    },
-    {
-      "id": "188738036",
-      "title": "船歌鱼水饺 黑猪肉大闸蟹水饺 264g 12只",
-      "price": "19.68元",
-      "url": "https://www.smzdm.com/p/188738036/",
-      "published_at": "2026-12-31T20:20:21+08:00",
+      "id": "188760739",
+      "title": "美汁源 100%苹果汁 0脂肪 250ml×6盒",
+      "price": "5.4元（需买2件，需用券）",
+      "url": "https://www.smzdm.com/p/188760739/",
+      "published_at": "2027-01-01T10:13:21+08:00",
       "votes": 12,
-      "comments": 9
-    },
-    {
-      "id": "188737966",
-      "title": "船歌鱼水饺 羽衣甘蓝鲅鱼水饺 264g 12只",
-      "price": "14.91元",
-      "url": "https://www.smzdm.com/p/188737966/",
-      "published_at": "2026-12-31T20:18:33+08:00",
-      "votes": 12,
-      "comments": 11
-    },
-    {
-      "id": "188737934",
-      "title": "思念 金牌虾水饺至臻虾皇400g20只",
-      "price": "12.91元（需买4件，需用券）",
-      "url": "https://www.smzdm.com/p/188737934/",
-      "published_at": "2026-12-31T20:17:23+08:00",
-      "votes": 10,
-      "comments": 12
-    },
-    {
-      "id": "188737829",
-      "title": "心相印 茶语精选悬挂式抽纸 4层 320抽×12提",
-      "price": "48.35元",
-      "url": "https://www.smzdm.com/p/188737829/",
-      "published_at": "2026-12-31T20:13:27+08:00",
-      "votes": 12,
-      "comments": 8
-    },
-    {
-      "id": "188736141",
-      "title": "福临门 长粒香 东北大米 10斤",
-      "price": "10.89元（需用券）",
-      "url": "https://www.smzdm.com/p/188736141/",
-      "published_at": "2026-12-31T19:40:27+08:00",
-      "votes": 12,
-      "comments": 10
-    },
-    {
-      "id": "188707378",
-      "title": "草原宏宝 内蒙原切羔羊肉片 净重1斤/袋",
-      "price": "32.98元返10积分后",
-      "url": "https://www.smzdm.com/p/188707378/",
-      "published_at": "2026-12-31T19:17:17+08:00",
-      "votes": 24,
-      "comments": 16
-    },
-    {
-      "id": "188651882",
-      "title": "思念 草原牛肉大葱水饺 1kg约60只",
-      "price": "13.91元（需买4件，需用券）",
-      "url": "https://www.smzdm.com/p/188651882/",
-      "published_at": "2026-12-31T18:35:01+08:00",
-      "votes": 13,
-      "comments": 14
-    },
-    {
-      "id": "188651105",
-      "title": "思念 金牌虾 虾仁三鲜水饺 480g 32只",
-      "price": "12.91元（需买4件，需用券）",
-      "url": "https://www.smzdm.com/p/188651105/",
-      "published_at": "2026-12-31T18:34:42+08:00",
-      "votes": 17,
-      "comments": 15
-    },
-    {
-      "id": "188731814",
-      "title": "云南花香蓝莓 100g×6盒 单果18-20mm",
-      "price": "26.99元（需买2件，需用券）",
-      "url": "https://www.smzdm.com/p/188731814/",
-      "published_at": "2026-12-31T17:56:25+08:00",
-      "votes": 16,
-      "comments": 9
-    },
-    {
-      "id": "188733360",
-      "title": "可心柔 V9 柔润保湿抽纸 3层 40抽×24包",
-      "price": "23.02元（需用券）",
-      "url": "https://www.smzdm.com/p/188733360/",
-      "published_at": "2026-12-31T17:30:26+08:00",
-      "votes": 10,
-      "comments": 11
-    },
-    {
-      "id": "188732694",
-      "title": "1号会员店 JJ级智利车厘子 5斤礼盒",
-      "price": "98.9元返10积分后",
-      "url": "https://www.smzdm.com/p/188732694/",
-      "published_at": "2026-12-31T17:03:10+08:00",
-      "votes": 10,
-      "comments": 23
-    },
-    {
-      "id": "188677576",
-      "title": "大牧汗 原切肥牛片 540g",
-      "price": "36.57元",
-      "url": "https://www.smzdm.com/p/188677576/",
-      "published_at": "2026-12-31T17:00:51+08:00",
-      "votes": 13,
-      "comments": 17
-    },
-    {
-      "id": "188708212",
-      "title": "涝河桥 供港宁夏滩羊 原切羊肉卷 净重480g/袋",
-      "price": "35.97元返20积分后",
-      "url": "https://www.smzdm.com/p/188708212/",
-      "published_at": "2026-12-31T17:00:28+08:00",
-      "votes": 18,
-      "comments": 33
-    },
-    {
-      "id": "188700281",
-      "title": "大凉山红颜99奶油草莓 特大果 1.8斤装 单果25-40克",
-      "price": "29.49元",
-      "url": "https://www.smzdm.com/p/188700281/",
-      "published_at": "2026-12-31T14:35:20+08:00",
-      "votes": 12,
-      "comments": 10
-    },
-    {
-      "id": "188712727",
-      "title": "苹果 MacBook Pro M5 Max 16英寸 (18+40核) 笔记本电脑",
-      "price": "101749元",
-      "url": "https://www.smzdm.com/p/188712727/",
-      "published_at": "2026-12-31T12:31:25+08:00",
-      "votes": 26,
-      "comments": 13
-    },
-    {
-      "id": "188710561",
-      "title": "金典 纯牛奶 250ml×24盒",
-      "price": "39.18元（需用券）",
-      "url": "https://www.smzdm.com/p/188710561/",
-      "published_at": "2026-12-31T12:00:14+08:00",
-      "votes": 14,
-      "comments": 29
-    },
-    {
-      "id": "188380252",
-      "title": "脆香米 牛奶夹心巧克力 216g 独立包装",
-      "price": "13.83元",
-      "url": "https://www.smzdm.com/p/188380252/",
-      "published_at": "2026-12-31T11:36:35+08:00",
-      "votes": 67,
-      "comments": 47
-    },
-    {
-      "id": "188710532",
-      "title": "蒙牛 酸酸乳草莓味250ml*24包",
-      "price": "16.35元（需用券）",
-      "url": "https://www.smzdm.com/p/188710532/",
-      "published_at": "2026-12-31T11:23:34+08:00",
-      "votes": 10,
-      "comments": 3
-    },
-    {
-      "id": "188547531",
-      "title": "今日必买：舒洁 湿厕纸 小皇冠湿巾厕纸80片*18包",
-      "price": "91.5元返25积分后",
-      "url": "https://www.smzdm.com/p/188547531/",
-      "published_at": "2026-12-31T10:52:55+08:00",
-      "votes": 42,
-      "comments": 34
-    },
-    {
-      "id": "188701911",
-      "title": "农夫山泉 纯净水 塑包 550ml×24瓶（12瓶×2提）",
-      "price": "15.78元（需用券）",
-      "url": "https://www.smzdm.com/p/188701911/",
-      "published_at": "2026-12-31T10:20:38+08:00",
-      "votes": 20,
-      "comments": 6
-    },
-    {
-      "id": "188706758",
-      "title": "草原宏宝 谷饲手把羊肉 2.5kg",
-      "price": "86.9元返30积分后",
-      "url": "https://www.smzdm.com/p/188706758/",
-      "published_at": "2026-12-31T10:15:15+08:00",
-      "votes": 18,
-      "comments": 21
-    },
-    {
-      "id": "188706634",
-      "title": "凯米 U6系列 31309 枪色超轻钛架+1.67超薄防蓝光镜片（0-800度）多款可选（可升级施洛华镜架）TK1",
-      "price": "149元包邮（评论+下单送擦拭纸一盒）",
-      "url": "https://www.smzdm.com/p/188706634/",
-      "published_at": "2026-12-31T10:13:10+08:00",
-      "votes": 12,
-      "comments": 14
-    },
-    {
-      "id": "188705672",
-      "title": "冷酸灵 专研抗敏泵式牙膏 100g×3支 赠2×牙刷",
-      "price": "26.07元（需用券）",
-      "url": "https://www.smzdm.com/p/188705672/",
-      "published_at": "2026-12-31T10:13:10+08:00",
-      "votes": 26,
-      "comments": 30
-    },
-    {
-      "id": "188657615",
-      "title": "每日必抢、随机免单：凯米 1.74极薄非球面树脂镜片+9051黑色超轻钛架（多款可选）（可升级施洛华镜架）TK1",
-      "price": "239元（评论+下单送擦拭纸一盒）",
-      "url": "https://www.smzdm.com/p/188657615/",
-      "published_at": "2026-12-31T10:10:14+08:00",
-      "votes": 10,
-      "comments": 14
-    },
-    {
-      "id": "188706461",
-      "title": "京东超市 惠选进口原切牛胸肋条 2斤 火锅食材",
-      "price": "74.78元（需用券）",
-      "url": "https://www.smzdm.com/p/188706461/",
-      "published_at": "2026-12-31T10:09:24+08:00",
-      "votes": 10,
-      "comments": 11
-    },
-    {
-      "id": "188600876",
-      "title": "上鲜 鸡翅中 3斤 大号",
-      "price": "过期 | 63.9元（需用券）",
-      "url": "https://www.smzdm.com/p/188600876/",
-      "published_at": "2026-12-31T10:09:08+08:00",
-      "votes": 28,
-      "comments": 55
-    },
-    {
-      "id": "188706363",
-      "title": "鲜京采 私厨 羊肉大葱水饺 400g/20只",
-      "price": "9.82元返10积分后",
-      "url": "https://www.smzdm.com/p/188706363/",
-      "published_at": "2026-12-31T10:08:19+08:00",
-      "votes": 22,
-      "comments": 13
+      "comments": 7
     },
     {
       "id": "170440989",
       "title": "今日必买：美团闪购 时令水果专场 领59-20/69-25/99-30神券",
       "price": "",
       "url": "https://www.smzdm.com/p/170440989/",
-      "published_at": "2026-12-31T10:00:38+08:00",
+      "published_at": "2027-01-01T10:01:36+08:00",
       "votes": 25,
       "comments": 4
     },
     {
-      "id": "188699931",
-      "title": "光明 有机3.6g优质蛋白纯牛奶 200mlX24盒",
-      "price": "41.76元（需用券）",
-      "url": "https://www.smzdm.com/p/188699931/",
-      "published_at": "2026-12-31T09:55:32+08:00",
+      "id": "188708106",
+      "title": "京东超市 澳洲和牛M4-5雪花牛排 800g",
+      "price": "107.22元（需用券）",
+      "url": "https://www.smzdm.com/p/188708106/",
+      "published_at": "2027-01-01T09:54:17+08:00",
+      "votes": 24,
+      "comments": 19
+    },
+    {
+      "id": "188712216",
+      "title": "1号会员店 新西兰散养原切羔羊肉卷 净重2斤",
+      "price": "65.94元",
+      "url": "https://www.smzdm.com/p/188712216/",
+      "published_at": "2027-01-01T09:53:53+08:00",
+      "votes": 24,
+      "comments": 26
+    },
+    {
+      "id": "188706461",
+      "title": "京东超市 惠选进口原切牛胸肋条 2斤 火锅食材",
+      "price": "74.78元（需用券）",
+      "url": "https://www.smzdm.com/p/188706461/",
+      "published_at": "2027-01-01T09:53:48+08:00",
       "votes": 14,
-      "comments": 15
+      "comments": 17
     },
     {
-      "id": "188677537",
-      "title": "大牧汗 内蒙精制原切羊肉片 540g",
-      "price": "42.42元",
-      "url": "https://www.smzdm.com/p/188677537/",
-      "published_at": "2026-12-31T09:46:15+08:00",
-      "votes": 12,
-      "comments": 12
-    },
-    {
-      "id": "188586329",
-      "title": "新日期：金典 纯牛奶 250ml×16盒×3箱 12月产",
-      "price": "过期 | 93元（需用券）",
-      "url": "https://www.smzdm.com/p/188586329/",
-      "published_at": "2026-12-31T06:13:45+08:00",
-      "votes": 35,
-      "comments": 42
+      "id": "188756606",
+      "title": "1号会员店 95%白鹅绒羽绒被 1300g 加厚 送牛奶绒四件套",
+      "price": "2113.95元（需用券）",
+      "url": "https://www.smzdm.com/p/188756606/",
+      "published_at": "2027-01-01T09:13:11+08:00",
+      "votes": 18,
+      "comments": 6
     }
   ]
 }
